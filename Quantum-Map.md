@@ -1,1 +1,0 @@
-Application mobile - Localisation à l'intérieur 
