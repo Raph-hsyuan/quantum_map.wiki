@@ -12,3 +12,7 @@ Enfin, grâce à la fonctionnalité Hot Reload du langage DART, le build des app
 ### Back-end
 ![Python](https://github.com/huangshenyuan-unice/ELIM_2019/blob/master/doc/python.png)
 Technologie: Python
+
+Python est un langage de programmation open source avec une grande communauté. De nouveaux outils sont ajoutés en permanence à son catalogue respectif. Python fournit une approche plus générale. 
+
+Parce que dans notre application, nous devons faire un apprentissage sur les données massives et donc nous avons besoins d'un langage avec une très bonne performance sur l'analyse de données. Et python s'agisse de langage interprété, ce qui est beaucoup plus adapté que les langages compilés pour cette domaine. Expliqué autrement, un langage interprété va permettre de visualiser directement le résultat de chaque étape de l’analyse, ce qui nous permet aussi debugger l'algorithme vitement. Un autre aspect de la chose est que le langage Python possède un ensemble d’instructions (de fonctions) déjà toutes faites et bien adaptées à l’analyse de données, d’où leur popularité en science des données. De plus, python possède de solides bibliothèques permettant d’écrire de puissants algorithmes de machine learning.
