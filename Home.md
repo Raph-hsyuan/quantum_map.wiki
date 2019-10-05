@@ -13,6 +13,11 @@
 * [Technologies de développement ](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Technologies-de-développement)
     *  [Front-end: Flutter](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Technologies-de-développement#front-end)
     *  [Back-end: Python](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Technologies-de-développement#back-end)
+    *  [Serveur Principale: EC2](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Technologies-de-développement#Serveur-Principale)
+    *  [Plate-forme de formation: SageMaker](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Technologies-de-développement#Plate-forme-de-formation)
+    *  [Base de données locale: Redis](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Technologies-de-développement#Base-de-données-locale)
+    *  [Base de données locale: MySQL & phpmyadmin](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Technologies-de-développement#Base-de-données-externe)
+
 * [Organisation du projet](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Organisation-du-projet)
 * [Suivi le projet](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Suivi-le-projet)
 
