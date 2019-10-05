@@ -47,8 +47,9 @@ Redis est très populaire, donc nous aimerions l'essayer...
 
 ***
 ### Base de données externe
-![Phpmyadmin](https://github.com/huangshenyuan-unice/ELIM_2019/blob/master/doc/phpmyadmin.png)
+![MySQL](https://github.com/huangshenyuan-unice/ELIM_2019/blob/master/doc/mysql.png)
 [Base de données locale: MySQL & phpmyadmin](https://phpmyadmin.online.net/index.php)
+
 Facile à utiliser, rapide. Avec phpmyadmin on peut éditer la base de données via l'interface graphique
 
 
