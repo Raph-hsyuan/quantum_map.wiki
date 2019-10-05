@@ -3,7 +3,7 @@ C'est une application mobile (Android / IOS) de localisation à l'intérieur. L'
 
 
 ### Principe de l'application
-Le principe de l'application est basé sur l'exploration de données. Dans l'environnement intérieur, après avoir collecté une grande quantité de données d'informations sur la location, les informations collectées sont utilisées pour calculer par l'algorithme de l'exploration de données afin de nous permettre de localiser à l'intérieur. Par conséquent, les utilisateurs peuvent obtenir une localisation précise de lui-même à l'intérieur.
+Le principe de l'application est basé sur l'analyse de scène. Dans l'environnement intérieur, après avoir collecté une grande quantité de signaux bruyant (RSSI) envoyés par les beacons deployés dans le salle, les informations de RSSI collectées sont utilisées pour calculer par l'algorithme de la reconnaissance de formes/apprentissage automatique afin de nous permettre de trouver la correspondance entre les informations d'empreinte digitale (Se compose de plusieurs forces de signal de Beacon->,UUID+RSSI) et les informations de localisation. Nous utilisons une grande quantité d'informations d'empreinte digitale et d'emplacement pour former le modèle pendant la phase de déploiement et l'envoyer au client pendant la phase d'application. Par conséquent, les utilisateurs peuvent obtenir une localisation précise de lui-même à l'intérieur.
 
 
 ### Clients cibles
