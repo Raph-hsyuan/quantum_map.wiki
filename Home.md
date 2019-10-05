@@ -9,6 +9,7 @@
     *   [Scénario d'utilisateur](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Scénarios#scénario-dutilisateur)
 * [Architecture logicielle](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Architecture-Logicielle)
     *   [Schema d'architecture](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Architecture-Logicielle#Schema-darchitecture)
+    *   [Description de l'architecture](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Architecture-Logicielle#Description-de-larchitecture)
 * [Technologies de développement ](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Technologies-de-développement)
     *  [Front-end: Flutter](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Technologies-de-développement#front-end)
     *  [Back-end: Python](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Technologies-de-développement#back-end)
