@@ -1,1 +1,1 @@
-s
+* [Sprint 1](https://github.com/huangshenyuan-unice/ELIM_2019/issues/1)
