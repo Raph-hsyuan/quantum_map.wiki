@@ -1,7 +1,7 @@
-## Scheme d'architecture
+### Scheme d'architecture
 ![Architecture Logicielle](https://github.com/huangshenyuan-unice/ELIM_2019/blob/master/doc/dessin_Architecture.jpg?raw=true)
 
-## Description de l'architecture
+### Description de l'architecture
 * Terminal utilisateur - Employé
   * Obtenir des informations sur l'environnement ：Force du signal de balise RSSI et numéro d’appareil UUID, ainsi que pression atmosphérique actuelle
   * Sélectionnez l'emplacement physique réel actuel
