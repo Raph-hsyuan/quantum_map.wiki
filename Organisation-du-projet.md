@@ -9,3 +9,9 @@
 * Intégration le front-end et le back-end
 * Tester iBeacon
 * Réalisation de l'algorithme
+
+### Sprint 3
+
+* Collection de données d'iBeacon
+* Tester de l'algorithme avec les données collectées
+* Construire le module d'apprentissage
