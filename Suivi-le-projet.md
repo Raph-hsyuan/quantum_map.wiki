@@ -1,1 +1,4 @@
+**Nous proposons un suivi sur le projet. Dans chaque sprint, nous avons préparé les tâches différentes comme issues sur GitHub**
+
 * [Sprint 1](https://github.com/huangshenyuan-unice/ELIM_2019/issues/1)
+
