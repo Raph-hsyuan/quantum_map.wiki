@@ -19,6 +19,9 @@
     *  [Base de données locale: MySQL & phpmyadmin](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Technologies-de-développement#Base-de-données-externe)
 
 * [Organisation du projet](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Organisation-du-projet)
+    *  [Sprint 1](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Organisation-du-projet#sprint-1)
+    *  [Sprint 2](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Organisation-du-projet#sprint-2)
+    *  [Sprint 3](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Organisation-du-projet#sprint-3)
 * [Suivi le projet](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Suivi-le-projet)
 
 
