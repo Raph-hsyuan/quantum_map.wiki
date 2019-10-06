@@ -23,6 +23,8 @@
     *  [Sprint 2](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Organisation-du-projet#sprint-2)
     *  [Sprint 3](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Organisation-du-projet#sprint-3)
 * [Suivi le projet](https://github.com/huangshenyuan-unice/ELIM_2019/wiki/Suivi-le-projet)
-
+    * [Sprint 1](https://github.com/huangshenyuan-unice/ELIM_2019/issues/1)
+    * [Sprint 2](https://github.com/huangshenyuan-unice/ELIM_2019/issues/2)
+    * [Sprint 3](https://github.com/huangshenyuan-unice/ELIM_2019/issues/3)
 
 
