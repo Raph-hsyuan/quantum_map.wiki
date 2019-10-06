@@ -1,7 +1,7 @@
 ### Front-end
 ![Flutter](https://github.com/huangshenyuan-unice/ELIM_2019/blob/master/doc/flutter.png)
 
-[Technologie: Flutter](https://flutter.dev/docs)
+[Cross-plateform: Flutter](https://flutter.dev/docs)
 
 Flutter est un framework gratuit et open source de développement natif multiplate-forme créé par Google. Flutter prend en charge le mobile (Android & iOS), ce qui nous permet donc de ne développer une application qu’une seule fois pour les différentes plateformes : IOS et Android. Flutter s’appuie sur le langage de programmation DART qui est facile à apprendre.
 
@@ -15,7 +15,7 @@ Il a un plugin qui appelle directement Tensorflow, ce qui facilite notre dévelo
 ### Back-end
 ![Python](https://github.com/huangshenyuan-unice/ELIM_2019/blob/master/doc/python.png)
 
-[Technologie: Python](https://docs.python.org/3/)
+[Back-end: Python](https://docs.python.org/3/)
 
 Python est un langage de programmation open source avec une grande communauté. De nouveaux outils sont ajoutés en permanence à son catalogue respectif. Python fournit une approche plus générale. 
 
