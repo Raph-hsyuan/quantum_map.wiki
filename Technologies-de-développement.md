@@ -1,3 +1,16 @@
+### Capteurs/équipement utilisés
+- Bluetooth 5.0: Recevoir les signaux envoyées par iBeacon et s'agir à localisation intérieure
+
+- iBeacon 5.0：Envoyer les signaux afin de proposer les information de location
+
+- Capteur barométrique：Caculé avec les données reçues afin de calculer l'étage de l'utilisateur
+
+- Gyroscope：Détecter l'orientation de portable afin d'économiser l'énergie
+
+- Boussole：Détecter l'orientation de portable
+
+- GPS (à l'extérieur)：Localisation à l'extérieur
+
 ### Front-end
 ![Flutter](https://github.com/huangshenyuan-unice/ELIM_2019/blob/master/doc/flutter.png)
 
