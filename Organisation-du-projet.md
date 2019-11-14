@@ -1,4 +1,4 @@
-Nous divisons temporairement le projet en trois sprints. Dans chaque sprint, nous réalisons les fonctionnalités différentes. Selon le sprint, nous compléterons les tâches correspondantes, ce qui nous permet de bien gérer notre projet. 
+Nous divisons temporairement le projet en deux sprints. Dans chaque sprint, nous réalisons les fonctionnalités différentes et un produit minimal. Selon le sprint, nous compléterons les tâches correspondantes, ce qui nous permet de bien gérer notre projet. 
 
 ### Sprint 1
 * Réalisation des interfaces principales
