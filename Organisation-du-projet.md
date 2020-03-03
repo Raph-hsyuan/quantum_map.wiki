@@ -16,7 +16,10 @@ Nous divisons temporairement le projet en deux sprints. Dans chaque sprint, nous
 * Réalisation un graphique radar
 * Récupération toutes les positions de IBeacons
 * Intégration les positions de IBeacons pour générer le graphique radar 
-### Sprint 4
+### Sprint 4 
 * Comparaison des algorithmes différents
 * Amélioration de l'algorithme
 * Ajouter un filtre de signal
+### Sprint 5
+* Amélioration de l'algorithme
+* Ajuster automatiquement les paramètres pour faciliter le déploiement 
