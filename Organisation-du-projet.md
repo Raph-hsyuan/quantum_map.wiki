@@ -12,3 +12,11 @@ Nous divisons temporairement le projet en deux sprints. Dans chaque sprint, nous
 * Réalisation de l'algorithme de localisation DBSCAN ： 
   - Réalisation de la partie d'apprentissage
   - Réalisation de la partie de localisation
+### Sprint 3 
+* Réalisation un graphique radar
+* Récupération toutes les positions de IBeacons
+* Intégration les positions de IBeacons pour générer le graphique radar 
+### Sprint 4
+* Comparaison des algorithmes différents
+* Amélioration de l'algorithme
+* Ajouter un filtre de signal
